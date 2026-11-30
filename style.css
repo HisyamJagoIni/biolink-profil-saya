@@ -1,0 +1,40 @@
+body {
+    background-color: #1a1a1a;/*warna gelap*/
+    font-family: Arial, sans-serif;
+}
+
+.wadah-hp {
+    background-color: #2a2a2a;
+    max-width: 350px;/*kunci ukuran HP!*/
+    margin: 50px auto;/*Ketengah Layar*/
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.foto-bulat {
+    width: 100px;
+    border-radius: 50px;/*Membuat foto melingkar sempurna*/
+    border: 3px solid #00ffcc;/*Garis Pinggir warna neon*/
+}
+
+.nama-akun {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.bio-singkat {
+    color: #aaaaaa;
+}
+
+.tombol-link {
+    display: block; /*Agar tombol turun ke bawah, tidak sejajar*/
+    background-color: white;
+    color: black;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 25px;
+    text-decoration: none;/*Menghilangkan garis bawah*/
+    font-weight: bold;
+    transition: 0.3s;
+}
